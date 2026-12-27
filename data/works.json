@@ -1,0 +1,616 @@
+[
+  {
+    "id": "w1",
+    "title": "新機動戦記ガンダムW",
+    "reading": "しんきどうせんきがんだむうぃんぐ",
+    "category": "アニメ",
+    "releaseDate": "1995-04-07",
+    "status": "done",
+    "favorite": true,
+    "completedAt": "2026-12-21",
+    "aliases": [
+      "ガンダムW"
+    ],
+    "tags": [
+      "SF"
+    ],
+    "officialUrl": "https://www.sunrise-inc.co.jp/work/detail.php?cid=88",
+    "series": "ガンダム",
+    "seriesOrder": 0,
+    "publicMemo": "",
+    "illustrationUrl": ""
+  },
+  {
+    "id": "w2",
+    "title": "新世紀エヴァンゲリオン",
+    "reading": "しんせいきえゔぁんげりおん",
+    "category": "アニメ",
+    "releaseDate": "1995-10-04",
+    "status": "doing",
+    "favorite": false,
+    "completedAt": "",
+    "aliases": [],
+    "tags": [
+      "SF"
+    ],
+    "officialUrl": "",
+    "series": "",
+    "seriesOrder": 0,
+    "publicMemo": "",
+    "illustrationUrl": ""
+  },
+  {
+    "id": "w3",
+    "title": "AKIRA",
+    "reading": "あきら",
+    "category": "映画",
+    "releaseDate": "1988-07-16",
+    "status": "done",
+    "favorite": false,
+    "completedAt": "",
+    "aliases": [],
+    "tags": [
+      "SF"
+    ],
+    "officialUrl": "",
+    "series": "",
+    "seriesOrder": 0,
+    "publicMemo": "",
+    "illustrationUrl": ""
+  },
+  {
+    "id": "w4",
+    "title": "少女終末旅行",
+    "reading": "しょうじょしゅうまつりょこう",
+    "category": "アニメ",
+    "releaseDate": "2017-10",
+    "status": "hold",
+    "favorite": true,
+    "completedAt": "",
+    "aliases": [],
+    "tags": [
+      "SF"
+    ],
+    "officialUrl": "",
+    "series": "",
+    "seriesOrder": 0,
+    "publicMemo": "",
+    "illustrationUrl": ""
+  },
+  {
+    "id": "w5",
+    "title": "スレイヤーズ",
+    "reading": "すれいやーず",
+    "category": "アニメ",
+    "releaseDate": "1995-04",
+    "status": "planned",
+    "favorite": false,
+    "completedAt": "",
+    "aliases": [],
+    "tags": [],
+    "officialUrl": "",
+    "series": "",
+    "seriesOrder": 0,
+    "publicMemo": "",
+    "illustrationUrl": ""
+  },
+  {
+    "id": "w6",
+    "title": "うずまき",
+    "reading": "うずまき",
+    "category": "漫画",
+    "releaseDate": "",
+    "status": "dropped",
+    "favorite": false,
+    "completedAt": "",
+    "aliases": [],
+    "tags": [],
+    "officialUrl": "",
+    "series": "",
+    "seriesOrder": 0,
+    "publicMemo": "",
+    "illustrationUrl": ""
+  },
+  {
+    "id": "w7",
+    "title": "イヴの時間",
+    "reading": "いゔのじかん",
+    "category": "アニメ",
+    "releaseDate": "",
+    "status": "done",
+    "favorite": true,
+    "completedAt": "",
+    "aliases": [],
+    "tags": [],
+    "officialUrl": "",
+    "series": "",
+    "seriesOrder": 0,
+    "publicMemo": "",
+    "illustrationUrl": ""
+  },
+  {
+    "id": "w8",
+    "title": "パプリカ",
+    "reading": "ぱぷりか",
+    "category": "映画",
+    "releaseDate": "2006-11",
+    "status": "doing",
+    "favorite": false,
+    "completedAt": "",
+    "aliases": [],
+    "tags": [],
+    "officialUrl": "",
+    "series": "",
+    "seriesOrder": 0,
+    "publicMemo": "",
+    "illustrationUrl": ""
+  },
+  {
+    "id": "demo0",
+    "title": "サンプル作品 01",
+    "reading": "さんぷるさくひん 01",
+    "category": "漫画",
+    "releaseDate": "1995-01",
+    "status": "planned",
+    "favorite": true,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo1",
+    "title": "サンプル作品 02",
+    "reading": "さんぷるさくひん 02",
+    "category": "アニメ",
+    "releaseDate": "1996-02",
+    "status": "doing",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo2",
+    "title": "サンプル作品 03",
+    "reading": "さんぷるさくひん 03",
+    "category": "映画",
+    "releaseDate": "1997-03",
+    "status": "done",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo3",
+    "title": "サンプル作品 04",
+    "reading": "さんぷるさくひん 04",
+    "category": "ゲーム",
+    "releaseDate": "1998-04",
+    "status": "hold",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo4",
+    "title": "サンプル作品 05",
+    "reading": "さんぷるさくひん 05",
+    "category": "その他",
+    "releaseDate": "1999-05",
+    "status": "dropped",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo5",
+    "title": "サンプル作品 06",
+    "reading": "さんぷるさくひん 06",
+    "category": "漫画",
+    "releaseDate": "1995-06",
+    "status": "planned",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo6",
+    "title": "サンプル作品 07",
+    "reading": "さんぷるさくひん 07",
+    "category": "アニメ",
+    "releaseDate": "1996-07",
+    "status": "doing",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo7",
+    "title": "サンプル作品 08",
+    "reading": "さんぷるさくひん 08",
+    "category": "映画",
+    "releaseDate": "1997-08",
+    "status": "done",
+    "favorite": true,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo8",
+    "title": "サンプル作品 09",
+    "reading": "さんぷるさくひん 09",
+    "category": "ゲーム",
+    "releaseDate": "1998-09",
+    "status": "hold",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo9",
+    "title": "サンプル作品 10",
+    "reading": "さんぷるさくひん 10",
+    "category": "その他",
+    "releaseDate": "1999-10",
+    "status": "dropped",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo10",
+    "title": "サンプル作品 11",
+    "reading": "さんぷるさくひん 11",
+    "category": "漫画",
+    "releaseDate": "1995-11",
+    "status": "planned",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo11",
+    "title": "サンプル作品 12",
+    "reading": "さんぷるさくひん 12",
+    "category": "アニメ",
+    "releaseDate": "1996-12",
+    "status": "doing",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo12",
+    "title": "サンプル作品 13",
+    "reading": "さんぷるさくひん 13",
+    "category": "映画",
+    "releaseDate": "1997-01",
+    "status": "done",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo13",
+    "title": "サンプル作品 14",
+    "reading": "さんぷるさくひん 14",
+    "category": "ゲーム",
+    "releaseDate": "1998-02",
+    "status": "hold",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo14",
+    "title": "サンプル作品 15",
+    "reading": "さんぷるさくひん 15",
+    "category": "その他",
+    "releaseDate": "1999-03",
+    "status": "dropped",
+    "favorite": true,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo15",
+    "title": "サンプル作品 16",
+    "reading": "さんぷるさくひん 16",
+    "category": "漫画",
+    "releaseDate": "1995-04",
+    "status": "planned",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo16",
+    "title": "サンプル作品 17",
+    "reading": "さんぷるさくひん 17",
+    "category": "アニメ",
+    "releaseDate": "1996-05",
+    "status": "doing",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo17",
+    "title": "サンプル作品 18",
+    "reading": "さんぷるさくひん 18",
+    "category": "映画",
+    "releaseDate": "1997-06",
+    "status": "done",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo18",
+    "title": "サンプル作品 19",
+    "reading": "さんぷるさくひん 19",
+    "category": "ゲーム",
+    "releaseDate": "1998-07",
+    "status": "hold",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo19",
+    "title": "サンプル作品 20",
+    "reading": "さんぷるさくひん 20",
+    "category": "その他",
+    "releaseDate": "1999-08",
+    "status": "dropped",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo20",
+    "title": "サンプル作品 21",
+    "reading": "さんぷるさくひん 21",
+    "category": "漫画",
+    "releaseDate": "1995-09",
+    "status": "planned",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo21",
+    "title": "サンプル作品 22",
+    "reading": "さんぷるさくひん 22",
+    "category": "アニメ",
+    "releaseDate": "1996-10",
+    "status": "doing",
+    "favorite": true,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo22",
+    "title": "サンプル作品 23",
+    "reading": "さんぷるさくひん 23",
+    "category": "映画",
+    "releaseDate": "1997-11",
+    "status": "done",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo23",
+    "title": "サンプル作品 24",
+    "reading": "さんぷるさくひん 24",
+    "category": "ゲーム",
+    "releaseDate": "1998-12",
+    "status": "hold",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo24",
+    "title": "サンプル作品 25",
+    "reading": "さんぷるさくひん 25",
+    "category": "その他",
+    "releaseDate": "1999-01",
+    "status": "dropped",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo25",
+    "title": "サンプル作品 26",
+    "reading": "さんぷるさくひん 26",
+    "category": "漫画",
+    "releaseDate": "1995-02",
+    "status": "planned",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo26",
+    "title": "サンプル作品 27",
+    "reading": "さんぷるさくひん 27",
+    "category": "アニメ",
+    "releaseDate": "1996-03",
+    "status": "doing",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo27",
+    "title": "サンプル作品 28",
+    "reading": "さんぷるさくひん 28",
+    "category": "映画",
+    "releaseDate": "1997-04",
+    "status": "done",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo28",
+    "title": "サンプル作品 29",
+    "reading": "さんぷるさくひん 29",
+    "category": "ゲーム",
+    "releaseDate": "1998-05",
+    "status": "hold",
+    "favorite": true,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo29",
+    "title": "サンプル作品 30",
+    "reading": "さんぷるさくひん 30",
+    "category": "その他",
+    "releaseDate": "1999-06",
+    "status": "dropped",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo30",
+    "title": "サンプル作品 31",
+    "reading": "さんぷるさくひん 31",
+    "category": "漫画",
+    "releaseDate": "1995-07",
+    "status": "planned",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo31",
+    "title": "サンプル作品 32",
+    "reading": "さんぷるさくひん 32",
+    "category": "アニメ",
+    "releaseDate": "1996-08",
+    "status": "doing",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo32",
+    "title": "サンプル作品 33",
+    "reading": "さんぷるさくひん 33",
+    "category": "映画",
+    "releaseDate": "1997-09",
+    "status": "done",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo33",
+    "title": "サンプル作品 34",
+    "reading": "さんぷるさくひん 34",
+    "category": "ゲーム",
+    "releaseDate": "1998-10",
+    "status": "hold",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo34",
+    "title": "サンプル作品 35",
+    "reading": "さんぷるさくひん 35",
+    "category": "その他",
+    "releaseDate": "1999-11",
+    "status": "dropped",
+    "favorite": false,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  },
+  {
+    "id": "demo35",
+    "title": "サンプル作品 36",
+    "reading": "さんぷるさくひん 36",
+    "category": "漫画",
+    "releaseDate": "1995-12",
+    "status": "planned",
+    "favorite": true,
+    "tags": [
+      "サンプル"
+    ],
+    "completedAt": ""
+  }
+]
