@@ -220,3 +220,19 @@ body, button, input, select, textarea { font-family: var(--dot); }
   #pages { display:none !important; }
   #list { flex:1 1 0; min-height:0; overflow-y:auto; }
 }
+
+/* v0.2.7: アイコンのみ調整。列の総幅は従来と同じ。 */
+.line { grid-template-columns:18px 65px minmax(0,1fr) 48px 20px 76px; }
+@media(min-width:768px){.line { grid-template-columns:18px 74px minmax(0,1fr) 38px 16px 68px; }}
+@media(max-width:767px){.line { grid-template-columns:8px 47px minmax(0,1fr) 25px 10px 38px; }}
+@media(max-width:360px){.line { grid-template-columns:7px 42px minmax(0,1fr) 23px 8px 34px; }}
+.official {display:inline-flex;align-items:center;justify-content:center;align-self:center;line-height:1;flex:none;}
+.official svg {width:0.9em;height:0.9em;display:block;}
+.clip-slot {display:flex;align-items:center;justify-content:flex-start;min-width:0;}
+.clip {display:inline-block;line-height:1;white-space:nowrap;}
+.heart,.heart:hover {animation:icon-heartbeat 1.15s steps(5,end) infinite;transform-origin:center;}
+.clip,.clip:hover {animation:icon-rattle .48s steps(1,end) infinite;transform-origin:center;}
+.clip {font-family:Arial,"Segoe UI Symbol",sans-serif;}
+@keyframes icon-heartbeat {0%,100%{transform:scale(1)} 15%{transform:scale(1.19)} 30%{transform:scale(1)} 45%{transform:scale(1.12)} 65%{transform:scale(1)}}
+@keyframes icon-rattle {0%,100%{transform:translate(0,0) rotate(0)} 25%{transform:translate(-.6px,0) rotate(-5deg)} 50%{transform:translate(.6px,-.4px) rotate(5deg)} 75%{transform:translate(0,.4px) rotate(-3deg)}}
+@media(prefers-reduced-motion:reduce){.heart,.clip,.heart:hover,.clip:hover{animation:none;transform:none;}}
