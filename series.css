@@ -1,0 +1,13 @@
+/* シリーズ名のリンク（既存デザインを維持） */
+.detail button.series-link {
+  color: #427fa8;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  background: none;
+  border: 0;
+  padding: 0;
+  text-align: left;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+.detail button.series-link:hover { color: #285b80; }
