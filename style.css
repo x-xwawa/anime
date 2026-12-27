@@ -51,38 +51,28 @@ body, button, input, select, textarea { font-family:var(--dot); }
     min-height: 0;
     margin: var(--desktop-edge) auto;
     padding: 0;
-    /* コンテナによる描画の分離を避ける */
+    container-type: inline-size;
   }
   .layout {
     position: absolute;
     inset: var(--desktop-inset-y) var(--desktop-inset-x);
     grid-template-columns: minmax(0, 25%) minmax(0, 1fr);
     grid-template-rows: minmax(0, 1fr) auto;
-    gap: clamp(8px, 1.2vw, 18px) clamp(12px, 2vw, 30px);
+    gap: clamp(8px, 1.2cqw, 18px) clamp(12px, 2cqw, 30px);
     min-height: 0;
   }
-  #categories { min-height:0; padding:0; gap:clamp(3px, .8vw, 12px); }
-  #categories button { font-size:clamp(12px, 1.45vw, 20px); padding:clamp(3px, .65vw, 10px) 4px; border-width:3px; width:min(170px, 82%); }
+  #categories { min-height:0; padding:0; gap:clamp(3px, .8cqw, 12px); }
+  #categories button { font-size:clamp(12px, 1.45cqw, 20px); padding:clamp(3px, .65cqw, 10px) 4px; border-width:3px; width:min(170px, 82%); }
   .memo { padding:0; min-width:0; }
-  .memo textarea { height:clamp(45px, 8vw, 120px); resize:none; }
-  .workspace { max-height:none; height:100%; padding-left:clamp(10px, 1.6vw, 24px); }
+  .memo textarea { height:clamp(45px, 8cqw, 120px); resize:none; }
+  .workspace { max-height:none; height:100%; padding-left:clamp(10px, 1.6cqw, 24px); }
   .workspace > :not(#list) { flex-shrink:0; }
   #list { flex:1 1 0; min-height:0; }
-  .line { grid-template-columns:18px 74px minmax(0,1fr) 38px 68px 16px; gap:4px; min-height:clamp(32px, 3.3vw, 46px); padding:5px 3px; }
+  .line { grid-template-columns:18px 74px minmax(0,1fr) 38px 68px 16px; gap:4px; min-height:clamp(32px, 3.3cqw, 46px); padding:5px 3px; }
   #pages { padding-top:8px; }
 }
 /* 横幅が広くても画面の高さが不足する場合は、縦スクロールを許可 */
 @media (min-width:768px) and (max-height:620px) {
   .frame { width:min(1500px, calc(100% - 48px), 980px); }
   .layout { inset:7% 7%; }
-}
-
-/* v0.2.2：背景画像を直接表示し、虹色だけをマスクする */
-.frame { isolation:isolate; }
-.frame-art { position:absolute; inset:0; width:100%; height:100%; z-index:0; pointer-events:none; }
-.frame-paper { z-index:1; background:transparent var(--frame-image) center / 100% 100% no-repeat; -webkit-mask:none; mask:none; }
-.frame-glow { z-index:0; }
-.layout { position:relative; z-index:1; }
-@media (min-width:768px) {
-  .layout { position:absolute; }
 }
