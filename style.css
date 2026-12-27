@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=DotGothic16&display=swap');
+/* 外枠・虹色の光：ここで調整 */
+:root{--background:#e9e9e9;--frame-color:#fff;--wave-size:88px;--rainbow-blur:9px;--rainbow-opacity:.78;--rainbow-speed:18s;--frame-margin:30px;--dot:'DotGothic16',monospace;--main:var(--dot)}
+*{box-sizing:border-box}body{margin:0;background:var(--background);color:#353535;font:13px var(--main)}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}button:disabled{cursor:default;color:#bbb}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px dotted #879bb9;outline-offset:2px}[hidden]{display:none!important}button,a{-webkit-tap-highlight-color:transparent}a{color:#777} .frame{position:relative;isolation:isolate;margin:var(--frame-margin) auto;max-width:1500px;width:calc(100% - var(--frame-margin)*2);padding:48px 56px;min-height:calc(100dvh - var(--frame-margin)*2)}.frame-art{position:absolute;inset:0;width:100%;height:100%;overflow:visible;z-index:-1;pointer-events:none}.paper{fill:var(--frame-color)}.halo{fill:none;stroke:#fff;stroke-width:20;filter:blur(var(--rainbow-blur));opacity:var(--rainbow-opacity)}.layout{display:grid;grid-template-columns:minmax(140px,24%) minmax(0,1fr);grid-template-rows:1fr auto;gap:22px 30px;min-height:calc(100dvh - 156px)}#categories{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:20px 0}#categories button{font:20px var(--dot);background:#e5e5e5;border:4px solid;border-color:#f2f2f2 #d6d6d6 #d6d6d6 #f2f2f2;width:min(170px,100%);padding:12px 4px;color:#777}#categories button.active{color:#404040;background:#eee;border-color:#d6d6d6 #f2f2f2 #f2f2f2 #d6d6d6}.workspace{grid-column:2;grid-row:1/3;min-width:0;border-left:1px solid #eee;padding-left:25px;display:flex;flex-direction:column;min-height:0;max-height:calc(100dvh - 156px)}#search,#sort{width:100%;border:1px solid #d3d3d3;background:#fafafa;border-radius:5px;padding:5px 9px;margin-bottom:10px;min-height:29px}#sort{border-radius:2px}#initials{display:flex;overflow-x:auto;white-space:nowrap;align-items:center;gap:0;padding:5px 0 12px;font:15px var(--dot);color:#888;scrollbar-width:thin}#initials button{border:0;background:none;padding:0 6px;border-right:1px solid #bbb;line-height:1.1}#initials button.active{text-decoration:underline;color:#333}.tools{display:flex;gap:12px;align-items:center;color:#888;font-size:11px}.tools button,#filters button,.detail button{border:0;background:none;text-decoration:underline;padding:3px;color:#777}.tools #count{margin-left:auto}#extra{display:flex;flex-wrap:wrap;gap:8px;padding:8px 0;font-size:12px}#filters{display:flex;flex-wrap:wrap;gap:5px}#filters button{background:#f4f4f4;text-decoration:none}#list{overflow:auto;min-height:0;border-top:1px solid #eee;scrollbar-width:thin;scrollbar-color:#ddd transparent;flex:1}.entry{border-bottom:1px solid #e5e5e5;background:#fafafa}.entry:hover{background:#fdfdfd}.line{display:grid;grid-template-columns:18px 65px minmax(0,1fr) 48px 76px 20px;gap:6px;align-items:center;min-height:46px;padding:7px 4px}.line button{background:none;border:0;padding:2px;text-align:left}.heart{color:#7acbdf;font-size:16px}.status{font:13px var(--dot);white-space:nowrap}.status.planned{color:#888}.status.doing{color:#419ec6}.status.done{color:#d66c9e}.status.hold{color:#aa873e}.status.dropped{color:#8c829f}.worktitle{display:flex;align-items:baseline;gap:3px 5px;flex-wrap:wrap;min-width:0}.worktitle .name{font-weight:500;font-size:13px;overflow-wrap:anywhere}.period,.date,.kind,.official{font-size:10px;color:#777}.period:hover,.official:hover{color:#444;text-decoration:underline}.official{text-decoration:none;font-size:13px}.date{text-align:right;white-space:nowrap}.clip{text-decoration:none;color:#8596a4}.detail{padding:8px 15px 15px 96px;font-size:12px;line-height:1.8;background:#fff}.detail p{margin:3px 0}.detail .tags button{background:#f1f1f1;margin:2px;text-decoration:none}.memo{align-self:end;padding:0 5px 12px;color:#888;font:13px var(--dot)}.memo textarea{display:block;width:100%;height:135px;border:1px solid #999;border-radius:16px;background:#fff;resize:vertical;padding:12px;font:13px var(--main);color:#444}#pages{display:flex;gap:7px;align-items:center;justify-content:center;padding:15px 0 0;color:#777;font:15px var(--dot)}#pages button{border:0;background:none;padding:3px 5px}#pages button.active{text-decoration:underline;color:#333}.empty{padding:30px;text-align:center;color:#777}#loading{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background-color:#ddd;background-image:linear-gradient(90deg,#aaa3 50%,transparent 50%),linear-gradient(#aaa3 50%,transparent 50%);background-size:40px 40px;font:16px var(--dot)}.window{background:white;border:1px solid #777;padding:5px;width:min(460px,86vw);box-shadow:5px 7px 14px #0002}.titlebar{display:flex;justify-content:space-between;background:#e7e7e7;border:1px solid #ccc;padding:3px;min-height:28px}.titlebar button{border:1px solid #ccc;background:white;width:27px}.window p{margin:28px 24px 20px}.progress{height:20px;border:1px solid #bbb;background:#f7f7f7;margin:0 24px}.progress div{height:100%;width:0;background:repeating-linear-gradient(90deg,#999 0 14px,#eee 14px 16px);animation:load 1.8s linear forwards}.actions{text-align:right;padding:35px 24px 20px}.actions button{border:1px solid #ccc;background:linear-gradient(white,#ececec);padding:5px 28px}@keyframes load{to{width:100%}}
+@media(max-width:767px){:root{--frame-margin:18px;--wave-size:70px;--rainbow-blur:7px}.frame{padding:35px 22px;min-height:calc(100dvh - 36px)}.layout{display:flex;flex-direction:column;gap:12px;min-height:0}#categories{flex-direction:row;justify-content:flex-start;gap:9px;padding:0;flex-wrap:wrap;order:1}#categories button{font-size:12px;border:0;background:none;width:auto;padding:2px 0}#categories button.active{text-decoration:underline;background:none}.workspace{display:contents}#search{order:0;margin:0}#sort{order:2;margin:0}#initials{order:3;padding:6px 0;font-size:14px}.tools{order:4}#extra{order:5}#filters{order:6}#list{order:7;overflow:visible;flex:auto}#pages{order:8;padding:12px 0}.memo{order:9;width:100%;padding:12px 0}.memo textarea{height:150px}.line{grid-template-columns:12px 48px minmax(0,1fr) 29px 48px 12px;gap:3px;min-height:44px;padding:6px 0}.status{font-size:10px}.worktitle .name{font-size:11px}.period,.date,.kind{font-size:9px}.heart,.official{font-size:12px}.detail{padding:8px 8px 12px 20px}.clip{font-size:10px}}@media(prefers-reduced-motion:reduce){.progress div{animation:none;width:100%}}
+.rainbow-segments{fill:none;stroke-width:19;stroke-linecap:round;filter:blur(var(--rainbow-blur));opacity:var(--rainbow-opacity)}.rainbow-segments use{fill:none}.heart:hover,.clip:hover{animation:jitter .22s steps(2) infinite}@keyframes jitter{50%{transform:translateX(1px) rotate(6deg)}}@media(prefers-reduced-motion:reduce){.heart:hover,.clip:hover{animation:none}}
+
+/* v0.2：手描きPNGの形をそのまま使う外枠 */
+@property --rainbow-angle { syntax: '<angle>'; initial-value: 0deg; inherits: false; }
+:root {
+  --frame-image: url("images/frame/frame-pc.png");
+  --rainbow-speed: 18s; /* 一周する時間 */
+  --rainbow-blur: 9px; /* 光のぼかし */
+  --rainbow-opacity: .85; /* 光の強さ */
+  --frame-inset: 0px; /* 画像の位置・大きさの微調整 */
+}
+.frame-art { inset: var(--frame-inset); width:auto; height:auto; overflow:visible; }
+.frame-paper, .frame-glow { position:absolute; inset:0; pointer-events:none; }
+/* PNGのアルファチャンネルで虹色を切り抜き、親要素でぼかす */
+.frame-colors, .frame-paper {
+  -webkit-mask: var(--frame-image) center / 100% 100% no-repeat;
+  mask: var(--frame-image) center / 100% 100% no-repeat;
+}
+.frame-paper { background: white; }
+.frame-glow { filter: blur(var(--rainbow-blur)); opacity:var(--rainbow-opacity); transform:scale(1.012); }
+.frame-colors { position:absolute; inset:0; background:conic-gradient(from var(--rainbow-angle), #ff9fdc, #ffc79b, #fff1a0, #adf5af, #94eaff, #c8a5ff, #ff9fdc); animation: rainbow-around var(--rainbow-speed) linear infinite; }
+@keyframes rainbow-around { to { --rainbow-angle: 360deg; } }
+/* すべてのUI文字をドットフォントに統一 */
+body, button, input, select, textarea { font-family:var(--dot); }
+.worktitle .name { font-weight:400; }
+#initials { font-size:12px; }
+#initials button { padding-inline:5px; }
+#pages { font-size:12px; gap:5px; }
+@media(max-width:767px) {
+  :root { --frame-image:url("images/frame/frame-sp.png"); --rainbow-blur:7px; }
+  #initials, #pages { font-size:11px; }
+  #initials button { padding-inline:4px; }
+}
+@media(prefers-reduced-motion:reduce) { .frame-colors { animation:none; } }
+
+/* v0.2.1：PC版のみ、手描きフレームの比率と内側の余白を調整 */
+@media (min-width:768px) {
+  :root {
+    --desktop-edge: 24px; /* 画面端と発光の余白 */
+    --desktop-inset-x: 8%; /* 外枠の内側の左右余白 */
+    --desktop-inset-y: 9%; /* 外枠の内側の上下余白 */
+  }
+  .frame {
+    width: min(1500px, calc(100% - 2 * var(--desktop-edge)), calc((100dvh - 2 * var(--desktop-edge)) * 1593 / 928));
+    aspect-ratio: 1593 / 928;
+    min-height: 0;
+    margin: var(--desktop-edge) auto;
+    padding: 0;
+    /* コンテナによる描画の分離を避ける */
+  }
+  .layout {
+    position: absolute;
+    inset: var(--desktop-inset-y) var(--desktop-inset-x);
+    grid-template-columns: minmax(0, 25%) minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr) auto;
+    gap: clamp(8px, 1.2vw, 18px) clamp(12px, 2vw, 30px);
+    min-height: 0;
+  }
+  #categories { min-height:0; padding:0; gap:clamp(3px, .8vw, 12px); }
+  #categories button { font-size:clamp(12px, 1.45vw, 20px); padding:clamp(3px, .65vw, 10px) 4px; border-width:3px; width:min(170px, 82%); }
+  .memo { padding:0; min-width:0; }
+  .memo textarea { height:clamp(45px, 8vw, 120px); resize:none; }
+  .workspace { max-height:none; height:100%; padding-left:clamp(10px, 1.6vw, 24px); }
+  .workspace > :not(#list) { flex-shrink:0; }
+  #list { flex:1 1 0; min-height:0; }
+  .line { grid-template-columns:18px 74px minmax(0,1fr) 38px 68px 16px; gap:4px; min-height:clamp(32px, 3.3vw, 46px); padding:5px 3px; }
+  #pages { padding-top:8px; }
+}
+/* 横幅が広くても画面の高さが不足する場合は、縦スクロールを許可 */
+@media (min-width:768px) and (max-height:620px) {
+  .frame { width:min(1500px, calc(100% - 48px), 980px); }
+  .layout { inset:7% 7%; }
+}
+
+/* v0.2.2：背景画像を直接表示し、虹色だけをマスクする */
+.frame { isolation:isolate; }
+.frame-art { position:absolute; inset:0; width:100%; height:100%; z-index:0; pointer-events:none; }
+.frame-paper { z-index:1; background:transparent var(--frame-image) center / 100% 100% no-repeat; -webkit-mask:none; mask:none; }
+.frame-glow { z-index:0; }
+.layout { position:relative; z-index:1; }
+@media (min-width:768px) {
+  .layout { position:absolute; }
+}
