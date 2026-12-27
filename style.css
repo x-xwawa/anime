@@ -214,3 +214,9 @@ body, button, input, select, textarea { font-family: var(--dot); }
 @media (max-width:360px) {
   .line { grid-template-columns: 7px 42px minmax(0,1fr) 23px 34px 8px; gap:1px; }
 }
+
+/* v0.2.6：PCのみページ番号を非表示。一覧が空いた領域を使用。 */
+@media (min-width:768px) {
+  #pages { display:none !important; }
+  #list { flex:1 1 0; min-height:0; overflow-y:auto; }
+}
